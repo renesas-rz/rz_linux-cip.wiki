@@ -1,0 +1,42 @@
+# Branch Information
+Please refer to the following information about the purpose is for each branch of this repository.
+
+# Linux-5.10 kernel
+| Branch | Status | MPU | Description |
+| --- | --- | ---| --- |
+| rz-5.10-cip1 | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0 |
+| rz-5.10-cip1-ABphase_counting | EOL| ? | | 
+| rz-5.10-cip1-rt1 | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L| VLP v3.0.0 |
+| rz-5.10-cip3 | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
+| rz-5.10-cip3-rt3 | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
+| |
+| develop/rzfive-v5.10-exp | EOL | RZ/Five | |
+| rzfive-5.10-cip1 | active | RZ/Five | |
+
+# Linux-4.19 kernel
+| Branch | Status | MPU | Description |
+| --- | --- | ---| --- |
+| rzg2-cip45 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.9 |
+| rzg2-cip45-rt19 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.9-RT |
+| rzg2-cip54 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.10 |
+| rzg2-cip54-rt21 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.10-RT |
+| rzg2-cip62 | active | RZ/G2H,N,M,E | VLP64 v1.0.11 |
+| rzg2-cip62-rt23 | active | RZ/G2H,N,M,E | VLP64 v1.0.11-RT |
+| rzg2-cip69 | active | RZ/G2H,N,M,E | VLP64 v1.0.12 |
+| rzg2-cip69-rt24 | active | RZ/G2H,N,M,E | VLP64 v1.0.12-RT |
+| |
+| rzg2l-cip33 | EOL | RZ/GL | BSP v1.1 |
+| rzg2l-cip41 | EOL | RZ/GL | BSP v1.3 |
+| rzg2l-cip54 | EOL | RZ/GL | BSP v1.4 |
+| |
+| rzv2l-cip33 | EOL | RZ/VL | BSP v1.0 |
+| rzv2l-cip41 | EOL | RZ/VL | BSP v1.0 |
+
+# Ignore
+Please ignore these branches
+* trial/rzg-5.10
+* linux-4.19.y-cip
+* rz-cip41-rt
+
+
+
