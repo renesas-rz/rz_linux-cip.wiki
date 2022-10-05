@@ -4,13 +4,15 @@ Please refer to the following information about the purpose is for each branch o
 # Linux-5.10 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| rz-5.10-cip3 | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
-| rz-5.10-cip3-rt3 | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
-| rz-5.10-cip1 | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0 |
-| rz-5.10-cip1-rt1 | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L| VLP v3.0.0 |
+| [rz-5.10-cip13](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13) | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.1 |
+| [rz-5.10-cip13-rt5](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13-rt5) | active | RZ/G2H,N,M,E | VLP v3.0.1 |
+| [rz-5.10-cip3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip3) | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
+| [rz-5.10-cip3-rt3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip3-rt) | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
+| [rz-5.10-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip1) | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0 |
+| [rz-5.10-cip1-rt1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip1-rt1) | active | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L| VLP v3.0.0 |
 | rz-5.10-cip1-ABphase_counting | EOL| | | 
 | |
-| rzfive-5.10-cip1 | active | RZ/Five | |
+| [rzfive-5.10-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rzfive-5.10-cip1) | active | RZ/Five | |
 | develop/rzfive-v5.10-exp | EOL | RZ/Five | |
 
 # Linux-4.19 kernel
