@@ -1,9 +1,16 @@
 # Branch Information
 Please refer to the following information about the purpose is for each branch of this repository.
 
+Status:
+* **Active**: This branch is supported and might receive updates.
+* **EOL**: No future updates to this branch.
+* **Preparing**: This branch is still in development and not tested yet.
+
 # Linux-5.10 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
+| [rz-5.10-cip22](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip22) | preparing | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.3 |
+| [rz-5.10-cip22-rt9](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip22-rt9) | preparing | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.3 
 | [rz-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip17) | active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.2 |
 | [rz-5.10-cip13](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13) | active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L | VLP v3.0.1 |
 | [rz-5.10-cip13-rt5](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13-rt5) | active | RZ/G2H,N,M,E | VLP v3.0.1 |
