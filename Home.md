@@ -18,7 +18,7 @@ Please refer to the following information about the purpose is for each branch o
 | [rz-5.10-cip22-rt9](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip22-rt9) | preparing | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.3 
 | [rz-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip17) | active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.2 |
 | [rz-5.10-cip13](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13) | active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L | VLP v3.0.1 |
-| [rz-5.10-cip13-rt5](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13-rt5) | active | RZ/G2H,N,M,E | VLP v3.0.1 |
+| [rz-5.10-cip13-rt5](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13-rt5) | active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> | VLP v3.0.1 |
 | [rz-5.10-cip3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip3) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
 | [rz-5.10-cip3-rt3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip3-rt) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
 | [rz-5.10-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip1) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0 |
