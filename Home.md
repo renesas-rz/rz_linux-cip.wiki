@@ -35,8 +35,12 @@ Please refer to the following information about the purpose is for each branch o
 # Linux-4.19 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| rzg2-cip78 | active | RZ/G2H,N,M,E | VLP64 v1.0.14 |
-| rzg2-cip78-rt26 | active | RZ/G2H,N,M,E | VLP64 v1.0.14-RT |
+| rzg2-cip94 | active | RZ/G2H,N,M,E | VLP64 v1.0.16 |
+| rzg2-cip94-rt29 | active | RZ/G2H,N,M,E | VLP64 v1.0.16-RT |
+| rzg2-cip85 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.15 |
+| rzg2-cip85-rt27 | active | RZ/G2H,N,M,E | VLP64 v1.0.15-RT |
+| rzg2-cip78 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.14 |
+| rzg2-cip78-rt26 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.14-RT |
 | rzg2-cip74 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.13 |
 | rzg2-cip74-rt25 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.13-RT |
 | rzg2-cip69 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.12 |
