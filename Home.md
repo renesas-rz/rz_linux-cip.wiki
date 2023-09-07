@@ -14,20 +14,19 @@ Please refer to the following information about the purpose is for each branch o
 # Linux-5.10 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4 |
-| [rz-5.10-cip29-rt12](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29-rt12) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4 
-| [v2ma/rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/v2ma/rz-5.10-cip29) |Preparing| RZ/V2MA |  |
-| [v2m/rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/v2m/rz-5.10-cip29) |Preparing| RZ/V2M |  |
-| [rz-5.10-cip22](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip22) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.3 |
-| [rz-5.10-cip22-rt9](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip22-rt9) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.3 
-| [rz-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip17) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.2 |
-| [rz-5.10-cip13](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L | VLP v3.0.1 |
-| [rz-5.10-cip13-rt5](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13-rt5) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> | VLP v3.0.1 |
-| [rz-5.10-cip3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip3) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
-| [rz-5.10-cip3-rt3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip3-rt) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1 |
-| [rz-5.10-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip1) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0 |
-| [rz-5.10-cip1-rt1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip1-rt1) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L| VLP v3.0.0 |
-| rz-5.10-cip1-ABphase_counting | EOL | | | 
+| [rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4<br>linux-5.10.175 |
+| [rz-5.10-cip29-rt12](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29-rt12) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4<br>linux-5.10.175 |
+| [v2ma/rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/v2ma/rz-5.10-cip29) |Preparing| RZ/V2MA | <br>linux-5.10.175 |
+| [v2m/rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/v2m/rz-5.10-cip29) |Preparing| RZ/V2M | <br>linux-5.10.175 |
+| [rz-5.10-cip22](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip22) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.3<br>linux-5.10.158 |
+| [rz-5.10-cip22-rt9](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip22-rt9) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.3 <br>linux-5.10.175
+| [rz-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip17) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.2<br>linux-5.10.145 |
+| [rz-5.10-cip13](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L | VLP v3.0.1<br>linux-5.10.131 |
+| [rz-5.10-cip13-rt5](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip13-rt5) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> | VLP v3.0.1<br>linux-5.10.131 |
+| [rz-5.10-cip3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip3) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1<br>linux-5.10.104 |
+| [rz-5.10-cip3-rt3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip3-rt) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0-update1<br>linux-5.10.104 |
+| [rz-5.10-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip1) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L | VLP v3.0.0<br>linux-5.10.83 |
+| [rz-5.10-cip1-rt1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip1-rt1) | EOL | RZ/G2H,N,M,E,L,LC,UL <br>RZ/V2L| VLP v3.0.0<br>linux-5.10.83 |
 | |
 | [rzfive-5.10-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rzfive-5.10-cip1) | EOL | RZ/Five | |
 | develop/rzfive-v5.10-exp | EOL | RZ/Five | |
