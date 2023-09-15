@@ -14,6 +14,8 @@ Please refer to the following information about the purpose is for each branch o
 # Linux-5.10 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
+| [rz-5.10-cip36](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip36) |Preparing| RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.5<br>linux-5.10.184 |
+| [rz-5.10-cip36-rt14](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip36-rt14) |Preparing| RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.5<br>linux-5.10.184 |
 | [rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4<br>linux-5.10.175 |
 | [rz-5.10-cip29-rt12](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29-rt12) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4<br>linux-5.10.175 |
 | [v2ma/rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/v2ma/rz-5.10-cip29) |Preparing| RZ/V2MA | <br>linux-5.10.175 |
