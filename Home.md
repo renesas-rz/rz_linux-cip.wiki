@@ -14,12 +14,12 @@ Please refer to the following information about the purpose is for each branch o
 # Linux-5.10 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [rz-5.10-cip101](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip101) |Preparing| RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.6<br>linux-5.10.288 |
-| [rz-5.10-cip101-rt32](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip101-rt32) |Preparing| RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.6<br>linux-5.10.288 |
+| [rzg3s-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzg3s-cip17) |active | RZ/G3S | BSP v1.0.0<br>linux-5.10.145 |
+| [rzg3s-cip17-rt7](https://github.com/renesas-rz/rz_linux-cip/tree/rzg3s-cip17-rt7) |active | RZ/G3S | BSP v1.0.0<br>linux-5.10.145 |
 | [rz-5.10-cip36](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip36) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.5<br>linux-5.10.184 |
 | [rz-5.10-cip36-rt14](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip36-rt14) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.5<br>linux-5.10.184 |
-| [rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4<br>linux-5.10.175 |
-| [rz-5.10-cip29-rt12](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29-rt12) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4<br>linux-5.10.175 |
+| [rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29) |EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4<br>linux-5.10.175 |
+| [rz-5.10-cip29-rt12](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip29-rt12) |EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.4<br>linux-5.10.175 |
 | [v2ma/rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/v2ma/rz-5.10-cip29) |Preparing| RZ/V2MA | <br>linux-5.10.175 |
 | [v2m/rz-5.10-cip29](https://github.com/renesas-rz/rz_linux-cip/tree/v2m/rz-5.10-cip29) |Preparing| RZ/V2M | <br>linux-5.10.175 |
 | [rz-5.10-cip22](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip22) | EOL | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.3<br>linux-5.10.158 |
@@ -38,6 +38,10 @@ Please refer to the following information about the purpose is for each branch o
 # Linux-4.19 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
+| rzg2-cip103 | active | RZ/G2H,N,M,E | VLP64 v1.0.18 |
+| rzg2-cip103-rt33 | active | RZ/G2H,N,M,E | VLP64 v1.0.18-RT |
+| rzg2-cip101 | active | RZ/G2H,N,M,E | VLP64 v1.0.17 |
+| rzg2-cip101-rt32 | active | RZ/G2H,N,M,E | VLP64 v1.0.17-RT |
 | rzg2-cip94 | active | RZ/G2H,N,M,E | VLP64 v1.0.16 |
 | rzg2-cip94-rt29 | active | RZ/G2H,N,M,E | VLP64 v1.0.16-RT |
 | rzg2-cip85 | EOL | RZ/G2H,N,M,E | VLP64 v1.0.15 |
