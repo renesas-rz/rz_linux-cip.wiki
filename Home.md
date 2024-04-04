@@ -14,6 +14,8 @@ Please refer to the following information about the purpose is for each branch o
 # Linux-5.10 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
+| [rz-5.10-cip41](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip41) |Preparing| RZ/G2H,N,M,E,L,LC,UL <br> RZ/G3S<br>RZ/V2L<br> RZ/Five | VLP v3.0.6<br>linux-5.10.201 |
+| [rz-5.10-cip41-rt17](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip41-rt17) |Preparing| RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.6<br>linux-5.10.201 |
 | [rzg3s-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzg3s-cip17) |active | RZ/G3S | BSP v1.0.0<br>linux-5.10.145 |
 | [rzg3s-cip17-rt7](https://github.com/renesas-rz/rz_linux-cip/tree/rzg3s-cip17-rt7) |active | RZ/G3S | BSP v1.0.0<br>linux-5.10.145 |
 | [rz-5.10-cip36](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip36) |active | RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.5<br>linux-5.10.184 |
