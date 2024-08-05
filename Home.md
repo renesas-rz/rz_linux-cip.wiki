@@ -14,7 +14,7 @@ Please refer to the following information about the purpose is for each branch o
 # Linux-5.10 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [rzv2h-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzv2h-5.10-cip17) |active| RZ/V2H | AI SDK v4.00<br>linux-5.10.145 |
+| [rzv2h-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzv2h-5.10-cip17) |active| RZ/V2H | RZ/V2H AI SDK v4.00<br>linux-5.10.145 |
 | [rz-5.10-cip41](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip41) |active| RZ/G2H,N,M,E,L,LC,UL <br> RZ/G3S<br>RZ/V2L<br> RZ/Five | VLP v3.0.6<br>linux-5.10.201 |
 | [rz-5.10-cip41-rt17](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip41-rt17) |active| RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.6<br>linux-5.10.201 |
 | [rzg3s-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzg3s-cip17) |active | RZ/G3S | BSP v1.0.0<br>linux-5.10.145 |
