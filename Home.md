@@ -11,6 +11,15 @@ Please refer to the following information about the purpose is for each branch o
 * **EOL**: No future updates to this branch.
 * **Preparing**: This branch is still in development and not tested yet.
 
+# Linux-6.1 kernel
+| Branch | Status | MPU | Description |
+| --- | --- | ---| --- |
+| [rz-6.1-cip28](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip28) |In Testing| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.107 |
+| [rz-6.1-cip28-rt15](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip28-rt15) |In Testing| | VLP v4.0.x<br>linux-6.1.107 |
+| [rzv2n-6.1-cip28](https://github.com/renesas-rz/rz_linux-cip/tree/rzv2n-6.1-cip28) | Active | RZ/V2N | AI SDK v5.10 <br>linux-6.1.107 |
+| [v2n/rz-6.1-cip28](https://github.com/renesas-rz/rz_linux-cip/tree/v2n/rz-6.1-cip28) | EOL | RZ/V2N | Temporary <br>linux-6.1.107 |
+
+
 # Linux-5.10 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
