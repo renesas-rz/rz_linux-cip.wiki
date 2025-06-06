@@ -24,8 +24,8 @@ Please refer to the following information about the purpose is for each branch o
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
 | [rz-5.10-cip54](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip54) |Active| RZ/G3x : S<br> RZ/G2x : H, N, M, E, L, LC, UL <br> RZ/G1x : H, N, M, E <br> RZ/V2x : L<br> RZ/Five | VLP v3.0.7<br>linux-5.10.229 |
-| [rzv2h-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzv2h-5.10-cip17) |active| RZ/V2H | RZ/V2H AI SDK v4.00<br>linux-5.10.145 |
-| [rzt2h-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzt2h-5.10-cip17) |active| RZ/T2H | RZ/T2H BSP<br>linux-5.10.145 |
+| [rzv2h-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzv2h-5.10-cip17) |Active| RZ/V2H | RZ/V2H AI SDK v4.00<br>linux-5.10.145 |
+| [rzt2h-5.10-cip17](https://github.com/renesas-rz/rz_linux-cip/tree/rzt2h-5.10-cip17) |Active| RZ/T2H | RZ/T2H BSP<br>linux-5.10.145 |
 | [rzt2h-5.10-cip17-rt7](https://github.com/renesas-rz/rz_linux-cip/tree/rzt2h-5.10-cip17-rt7) |active| RZ/T2H | RZ/T2H BSP<br>linux-5.10.145 |
 | [rz-5.10-cip41](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip41) |EOL| RZ/G3x : S<br> RZ/G2x: H, N, M, E, L, LC, UL <br> RZ/V2x: L<br> RZ/Five | VLP v3.0.6<br>linux-5.10.201 |
 | [rz-5.10-cip41-rt17](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip41-rt17) |EOL| RZ/G2H,N,M,E,L,LC,UL <br> RZ/V2L<br> RZ/Five | VLP v3.0.6<br>linux-5.10.201 |
