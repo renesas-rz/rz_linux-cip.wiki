@@ -11,6 +11,12 @@ Please refer to the following information about the purpose is for each branch o
 * **EOL**: No future updates to this branch.
 * **Preparing**: This branch is still in development and not tested yet.
 
+# Linux-6.12 kernel
+| Branch | Status | MPU | Description |
+| --- | --- | ---| --- |
+| [rz-6.12-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.12-cip1) |Preparing| RZ/G2L | BSP-Plus<br>linux-6.12.29 |
+
+
 # Linux-6.1 kernel
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
