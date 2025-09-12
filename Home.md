@@ -12,21 +12,33 @@ Please refer to the following information about the purpose is for each branch o
 * **Preparing**: This branch is still in development and not tested yet.
 
 # Linux-6.12 kernel
+
+[all 6.12 branches](https://github.com/renesas-rz/rz_linux-cip/branches/all?query=6.12-)
+
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
+| [rzplus-6.12-cip3](https://github.com/renesas-rz/rz_linux-cip/tree/rzplus-6.12-cip3) |Preparing| RZ/G2L | BSP-Plus<br>linux-6.12.34 |
 | [rz-6.12-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.12-cip1) |Preparing| RZ/G2L | BSP-Plus<br>linux-6.12.29 |
 
 
+
 # Linux-6.1 kernel
+
+[all 6.1 branches](https://github.com/renesas-rz/rz_linux-cip/branches/all?query=6.1-)
+
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
+| [rz-6.1-cip43](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip43) |Active| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.141 |
+| [rz-6.1-cip43-rt23](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip43-rt23) |Active| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.141 |
 | [rz-6.1-cip28](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip28) |Active| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.107 |
 | [rz-6.1-cip28-rt15](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip28-rt15) |Active| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.107 |
 | [rzv2n-6.1-cip28](https://github.com/renesas-rz/rz_linux-cip/tree/rzv2n-6.1-cip28) | Active | RZ/V2N | AI SDK v5.10 <br>linux-6.1.107 |
 | [v2n/rz-6.1-cip28](https://github.com/renesas-rz/rz_linux-cip/tree/v2n/rz-6.1-cip28) | EOL | RZ/V2N | Temporary <br>linux-6.1.107 |
 
-
 # Linux-5.10 kernel
+
+[all 5.10 branches](https://github.com/renesas-rz/rz_linux-cip/branches/all?query=5.10-)
+
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
 | [rz-5.10-cip54](https://github.com/renesas-rz/rz_linux-cip/tree/rz-5.10-cip54) |Active| RZ/G3x : S<br> RZ/G2x : H, N, M, E, L, LC, UL <br> RZ/G1x : H, N, M, E <br> RZ/V2x : L<br> RZ/Five | VLP v3.0.7<br>linux-5.10.229 |
