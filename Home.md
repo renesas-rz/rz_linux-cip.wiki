@@ -17,8 +17,9 @@ Please refer to the following information about the purpose is for each branch o
 
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [rzplus-6.12-cip3](https://github.com/renesas-rz/rz_linux-cip/tree/rzplus-6.12-cip3) |Preparing| RZ/G2L | BSP-Plus<br>linux-6.12.34 |
-| [rz-6.12-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.12-cip1) |Preparing| RZ/G2L | BSP-Plus<br>linux-6.12.29 |
+| [rz-6.12-cip7](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.12-cip7) |Preparing| RZ/G2L | BSP-Plus<br>linux-6.12.43 |
+| [rz-6.12-cip3](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.12-cip3) |Active| RZ/G2L | BSP-Plus<br>linux-6.12.34 |
+| [rz-6.12-cip1](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.12-cip1) |EOL| RZ/G2L | BSP-Plus<br>linux-6.12.29 |
 
 
 
