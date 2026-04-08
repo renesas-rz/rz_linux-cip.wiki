@@ -29,8 +29,8 @@ Please refer to the following information about the purpose is for each branch o
 
 | Branch | Status | MPU | Description |
 | --- | --- | ---| --- |
-| [rz-6.1-cip43](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip43) |Active| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.141 |
-| [rz-6.1-cip43-rt23](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip43-rt23) |Active| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.141 |
+| [rz-6.1-cip43](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip43) |Active| RZ/G3E <br> RZ/G2L<br>RZ/V2H<br>RZ/V2N | VLP v4.0.x<br>linux-6.1.141 |
+| [rz-6.1-cip43-rt23](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip43-rt23) |Active| RZ/G3E <br>RZ/G2L<br>RZ/V2H<br>RZ/V2N | VLP v4.0.x<br>linux-6.1.141 |
 | [rz-6.1-cip28](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip28) |Active| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.107 |
 | [rz-6.1-cip28-rt15](https://github.com/renesas-rz/rz_linux-cip/tree/rz-6.1-cip28-rt15) |Active| RZ/G3E <br> RZ/G2L | VLP v4.0.x<br>linux-6.1.107 |
 | [rzv2n-6.1-cip28](https://github.com/renesas-rz/rz_linux-cip/tree/rzv2n-6.1-cip28) | Active | RZ/V2N | AI SDK v5.10 <br>linux-6.1.107 |
